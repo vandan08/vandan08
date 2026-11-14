@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 262" width="720" height="262" role="img" aria-label="Aegis request flow: the client gets a token from the auth server, the gateway asks Open Policy Agent before letting a request through to the service, which re-checks the token and appends to a hash-chained audit log. Denied requests stop at the gateway.">
+  <defs>
+    <clipPath id="panel"><rect width="720" height="262" rx="12"/></clipPath>
+  </defs>
+  <g clip-path="url(#panel)">
+    <rect width="720" height="262" fill="#0d1117"/>
+
+    <!-- edges -->
+    <g stroke="#30363d" stroke-width="2" fill="none">
+      <path d="M109 56 V178"/>
+      <path d="M109 178 H611"/>
+      <path d="M360 56 V178"/>
+      <path d="M611 56 V178"/>
+    </g>
+    <g stroke="#2dd4bf" stroke-width="2" fill="none" stroke-dasharray="4 8" opacity="0.45">
+      <path d="M109 178 H611">
+        <animate attributeName="stroke-dashoffset" values="24;0" dur="1.2s" repeatCount="indefinite"/>
+      </path>
+    </g>
+
+    <!-- packets travel under the nodes, so they vanish into each hop -->
+    <circle r="6" fill="#2dd4bf">
+      <animateMotion dur="4.4s" repeatCount="indefinite" path="M109 178 H360 V56 V178 H611 V56"/>
+    </circle>
+    <circle r="6" fill="#f85149" opacity="0">
+      <animateMotion dur="4.4s" begin="2.2s" repeatCount="indefinite" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.5;1" path="M109 178 H360 V56"/>
+      <animate attributeName="opacity" dur="4.4s" begin="2.2s" repeatCount="indefinite" values="1;1;0;0" keyTimes="0;0.5;0.55;1"/>
+    </circle>
+
+    <!-- nodes -->
+    <g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,Liberation Mono,monospace" text-anchor="middle">
+      <g fill="#161b22" stroke="#30363d" stroke-width="1.5">
+        <rect x="24" y="28" width="170" height="56" rx="8"/>
+        <rect x="275" y="28" width="170" height="56" rx="8"/>
+        <rect x="526" y="28" width="170" height="56" rx="8"/>
+        <rect x="24" y="150" width="170" height="56" rx="8"/>
+        <rect x="275" y="150" width="170" height="56" rx="8" stroke="#2dd4bf"/>
+        <rect x="526" y="150" width="170" height="56" rx="8"/>
+      </g>
+      <g fill="#f0f6fc" font-size="14" font-weight="700">
+        <text x="109" y="52">Auth server</text>
+        <text x="360" y="52">Open Policy Agent</text>
+        <text x="611" y="52">Audit log</text>
+        <text x="109" y="174">Client</text>
+        <text x="360" y="174">API gateway</text>
+        <text x="611" y="174">Service</text>
+      </g>
+      <g fill="#7d8590" font-size="11.5">
+        <text x="109" y="71">OAuth2 / OIDC + MFA</text>
+        <text x="360" y="71">Rego decision</text>
+        <text x="611" y="71">hash-chained</text>
+        <text x="109" y="193">holds the token</text>
+        <text x="360" y="193">asks before forwarding</text>
+        <text x="611" y="193">re-checks the token</text>
+      </g>
+
+      <!-- deny flash on the policy node -->
+      <rect x="275" y="28" width="170" height="56" rx="8" fill="none" stroke="#f85149" stroke-width="2" opacity="0">
+        <animate attributeName="opacity" dur="4.4s" begin="2.2s" repeatCount="indefinite" values="0;0;1;0;0" keyTimes="0;0.48;0.55;0.8;1"/>
+      </rect>
+      <g opacity="0">
+        <animate attributeName="opacity" dur="4.4s" begin="2.2s" repeatCount="indefinite" values="0;0;1;1;0" keyTimes="0;0.5;0.56;0.85;1"/>
+        <rect x="372" y="104" width="62" height="24" rx="12" fill="#f85149"/>
+        <text x="403" y="121" fill="#0d1117" font-size="12" font-weight="700">403</text>
+      </g>
+
+      <!-- legend -->
+      <g font-size="12" text-anchor="start">
+        <circle cx="30" cy="237" r="5" fill="#2dd4bf"/>
+        <text x="42" y="241" fill="#c9d1d9">allowed: policy says yes, service checks again</text>
+        <circle cx="410" cy="237" r="5" fill="#f85149"/>
+        <text x="422" y="241" fill="#c9d1d9">denied, or OPA unreachable: fails closed</text>
+      </g>
+    </g>
+  </g>
+  <rect x="0.5" y="0.5" width="719" height="261" rx="12" fill="none" stroke="#30363d"/>
+</svg>
