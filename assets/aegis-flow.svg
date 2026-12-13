@@ -3,7 +3,7 @@
     <clipPath id="panel"><rect width="720" height="262" rx="12"/></clipPath>
   </defs>
   <g clip-path="url(#panel)">
-    <rect width="720" height="262" fill="#0d1117"/>
+    <rect width="720" height="262" fill="#080d0b"/>
 
     <!-- edges -->
     <g stroke="#30363d" stroke-width="2" fill="none">
@@ -12,14 +12,14 @@
       <path d="M360 56 V178"/>
       <path d="M611 56 V178"/>
     </g>
-    <g stroke="#2dd4bf" stroke-width="2" fill="none" stroke-dasharray="4 8" opacity="0.45">
+    <g stroke="#3dff9a" stroke-width="2" fill="none" stroke-dasharray="4 8" opacity="0.45">
       <path d="M109 178 H611">
         <animate attributeName="stroke-dashoffset" values="24;0" dur="1.2s" repeatCount="indefinite"/>
       </path>
     </g>
 
     <!-- packets travel under the nodes, so they vanish into each hop -->
-    <circle r="6" fill="#2dd4bf">
+    <circle r="6" fill="#3dff9a">
       <animateMotion dur="4.4s" repeatCount="indefinite" path="M109 178 H360 V56 V178 H611 V56"/>
     </circle>
     <circle r="6" fill="#f85149" opacity="0">
@@ -34,7 +34,7 @@
         <rect x="275" y="28" width="170" height="56" rx="8"/>
         <rect x="526" y="28" width="170" height="56" rx="8"/>
         <rect x="24" y="150" width="170" height="56" rx="8"/>
-        <rect x="275" y="150" width="170" height="56" rx="8" stroke="#2dd4bf"/>
+        <rect x="275" y="150" width="170" height="56" rx="8" stroke="#3dff9a"/>
         <rect x="526" y="150" width="170" height="56" rx="8"/>
       </g>
       <g fill="#f0f6fc" font-size="14" font-weight="700">
@@ -61,12 +61,12 @@
       <g opacity="0">
         <animate attributeName="opacity" dur="4.4s" begin="2.2s" repeatCount="indefinite" values="0;0;1;1;0" keyTimes="0;0.5;0.56;0.85;1"/>
         <rect x="372" y="104" width="62" height="24" rx="12" fill="#f85149"/>
-        <text x="403" y="121" fill="#0d1117" font-size="12" font-weight="700">403</text>
+        <text x="403" y="121" fill="#080d0b" font-size="12" font-weight="700">403</text>
       </g>
 
       <!-- legend -->
       <g font-size="12" text-anchor="start">
-        <circle cx="30" cy="237" r="5" fill="#2dd4bf"/>
+        <circle cx="30" cy="237" r="5" fill="#3dff9a"/>
         <text x="42" y="241" fill="#c9d1d9">allowed: policy says yes, service checks again</text>
         <circle cx="410" cy="237" r="5" fill="#f85149"/>
         <text x="422" y="241" fill="#c9d1d9">denied, or OPA unreachable: fails closed</text>

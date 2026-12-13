@@ -1,50 +1,40 @@
 <a href="https://www.vandansheth.in">
-  <img src="assets/hero.svg" width="100%" alt="Terminal session. whoami: Vandan Sheth, backend engineer, Ahmedabad, India. Focus: I build security and reliability infrastructure in Java and Go. Live: portfolio, lab, concept-atlas, ledgerline, preflight, credlayer. Now: taking Aegis (zero-trust IAM) to a public demo and v1.0.0.">
+  <img src="assets/hero.svg" width="100%" alt="Terminal session. whoami: Vandan Sheth, software engineer, application security moving into GRC. A mock nmap scan lists open services: Aegis for identity and access, ChainSentry for vulnerability management, Vigil for incident response, and GRC (ISO 27001 and NIST CSF 2.0), which is still opening. Objective: GRC analyst, with forensics as the second skill.">
 </a>
 
 <p align="center">
-  <a href="https://www.vandansheth.in"><img src="https://img.shields.io/badge/Portfolio-vandansheth.in-2dd4bf?style=for-the-badge&labelColor=0d1117" alt="Portfolio"></a>
-  <a href="https://www.vandansheth.in/resume.pdf"><img src="https://img.shields.io/badge/R%C3%A9sum%C3%A9-PDF-2dd4bf?style=for-the-badge&labelColor=0d1117" alt="Résumé (PDF)"></a>
-  <a href="https://www.linkedin.com/in/vandan-sheth08/"><img src="https://img.shields.io/badge/LinkedIn-vandan--sheth08-2dd4bf?style=for-the-badge&labelColor=0d1117" alt="LinkedIn"></a>
-  <a href="mailto:vandanbsheth9@gmail.com"><img src="https://img.shields.io/badge/Email-say%20hello-2dd4bf?style=for-the-badge&labelColor=0d1117" alt="Email"></a>
-  <a href="https://leetcode.com/u/vandan08/"><img src="https://img.shields.io/badge/LeetCode-vandan08-2dd4bf?style=for-the-badge&labelColor=0d1117" alt="LeetCode"></a>
+  <a href="https://www.vandansheth.in"><img src="https://img.shields.io/badge/Portfolio-vandansheth.in-3dff9a?style=for-the-badge&labelColor=080d0b" alt="Portfolio"></a>
+  <a href="https://www.vandansheth.in/resume.pdf"><img src="https://img.shields.io/badge/R%C3%A9sum%C3%A9-PDF-3dff9a?style=for-the-badge&labelColor=080d0b" alt="Résumé (PDF)"></a>
+  <a href="https://www.linkedin.com/in/vandan-sheth08/"><img src="https://img.shields.io/badge/LinkedIn-vandan--sheth08-3dff9a?style=for-the-badge&labelColor=080d0b" alt="LinkedIn"></a>
+  <a href="mailto:vandanbsheth9@gmail.com"><img src="https://img.shields.io/badge/Email-say%20hello-3dff9a?style=for-the-badge&labelColor=080d0b" alt="Email"></a>
+  <a href="https://leetcode.com/u/vandan08/"><img src="https://img.shields.io/badge/LeetCode-vandan08-3dff9a?style=for-the-badge&labelColor=080d0b" alt="LeetCode"></a>
 </p>
 
 <p align="center">
-  <b>Backend engineer at OneIT since July 2024.</b><br>
+  <b>I build security controls. Now I'm learning to govern them.</b><br>
+  Software engineer at OneIT since July 2024, working in development and application security.<br>
   Prefer a terminal? Run <code>npx vandans</code>.
 </p>
 
-## Try something, right now
+## Current mission: GRC analyst
 
-Each of these runs in your browser. The badge is a live check, so it tells you whether the site is up as you read this.
+<a href="https://github.com/vandan08/cyber-fieldnotes">
+  <img src="https://raw.githubusercontent.com/vandan08/cyber-fieldnotes/main/assets/progress.svg" width="100%" alt="Progress through my six-stage GRC roadmap, drawn from the checklists in cyber-fieldnotes">
+</a>
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🩺 Fix a broken dev machine</h3>
-      <p>The real <a href="https://github.com/vandan08/preflight">Preflight</a> engine, compiled to WebAssembly and pointed at a deliberately broken environment. Watch it explain what is wrong in plain English.</p>
-      <a href="https://preflight.vandansheth.in"><img src="https://img.shields.io/website?url=https%3A%2F%2Fpreflight.vandansheth.in&label=preflight%20playground&up_message=live&down_message=down&up_color=2dd4bf&style=flat-square&labelColor=0d1117" alt="Preflight playground status"></a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🧠 Run a transformer in a tab</h3>
-      <p><a href="https://github.com/vandan08/ai-ml-concepts">Concept Atlas</a>: 34 notes and 13 interactive labs on how language models work. Two of the labs run a real transformer client-side.</p>
-      <a href="https://aiml.vandansheth.in"><img src="https://img.shields.io/website?url=https%3A%2F%2Faiml.vandansheth.in&label=concept%20atlas&up_message=live&down_message=down&up_color=2dd4bf&style=flat-square&labelColor=0d1117" alt="Concept Atlas status"></a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🧪 Get marked on an algorithm</h3>
-      <p>The Lab plays an algorithm back step by step, then asks <i>you</i> for the next step and names the misconception when you get it wrong. The engine is hand-written and deterministic, never a model.</p>
-      <a href="https://lab.vandansheth.in"><img src="https://img.shields.io/website?url=https%3A%2F%2Flab.vandansheth.in&label=the%20lab&up_message=live&down_message=down&up_color=2dd4bf&style=flat-square&labelColor=0d1117" alt="The Lab status"></a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🧾 Prove work nobody can see</h3>
-      <p><a href="https://github.com/vandan08/ledgerline">Ledgerline</a> issues Ed25519-signed receipts of merged-PR activity in private repos. Anyone can verify one offline, without seeing the code.</p>
-      <a href="https://ledgerline.vandansheth.in"><img src="https://img.shields.io/website?url=https%3A%2F%2Fledgerline.vandansheth.in&label=ledgerline&up_message=live&down_message=down&up_color=2dd4bf&style=flat-square&labelColor=0d1117" alt="Ledgerline status"></a>
-    </td>
-  </tr>
-</table>
+I'm learning in public in **[cyber-fieldnotes](https://github.com/vandan08/cyber-fieldnotes)**: the roadmap, my notes and the links worth keeping. The bars above come from its checklists, so they only move when I finish something.
+
+## Controls I've built
+
+Each project puts a security control into working code. The references show which control it relates to. They aren't a claim of certification.
+
+| Control area | What I built | ISO 27001:2022 | NIST CSF 2.0 |
+|---|---|---|---|
+| **Access control** | [Aegis](https://github.com/vandan08/aegis-platform) checks every request against a central policy and denies by default | A.5.15, A.8.5 | PR.AA |
+| **Logging** | Aegis keeps a hash-chained audit log that shows if an event was changed, deleted or reordered | A.8.15 | PR.PS |
+| **Vulnerability management** | [ChainSentry](https://github.com/vandan08/chainsentry) ranks findings by likely exploitation, not raw severity | A.8.8 | ID.RA |
+| **Supply chain** | ChainSentry gates merges with policy-as-code and produces SBOMs | A.5.21 | GV.SC |
+| **Incident management** | [Vigil](https://github.com/vandan08/Vigil-) takes each incident through a fixed lifecycle with an append-only timeline | A.5.26 | RS.MA |
 
 ## Flagship: [Aegis](https://github.com/vandan08/aegis-platform), a zero-trust identity and access platform
 
@@ -67,7 +57,7 @@ An OAuth2 / OpenID Connect authorization server, an API gateway that asks Open P
 
 </details>
 
-## More work
+## More security and reliability work
 
 <table>
   <tr>
@@ -96,12 +86,46 @@ An OAuth2 / OpenID Connect authorization server, an API gateway that asks Open P
   </tr>
 </table>
 
+## Try something, right now
+
+Each of these runs in your browser. The badge is a live check, so it tells you whether the site is up as you read this.
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🩺 Fix a broken dev machine</h3>
+      <p>The real <a href="https://github.com/vandan08/preflight">Preflight</a> engine, compiled to WebAssembly and pointed at a deliberately broken environment. Watch it explain what is wrong in plain English.</p>
+      <a href="https://preflight.vandansheth.in"><img src="https://img.shields.io/website?url=https%3A%2F%2Fpreflight.vandansheth.in&label=preflight%20playground&up_message=live&down_message=down&up_color=3dff9a&style=flat-square&labelColor=080d0b" alt="Preflight playground status"></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🧠 Run a transformer in a tab</h3>
+      <p><a href="https://github.com/vandan08/ai-ml-concepts">Concept Atlas</a>: 34 notes and 13 interactive labs on how language models work. Two of the labs run a real transformer client-side.</p>
+      <a href="https://aiml.vandansheth.in"><img src="https://img.shields.io/website?url=https%3A%2F%2Faiml.vandansheth.in&label=concept%20atlas&up_message=live&down_message=down&up_color=3dff9a&style=flat-square&labelColor=080d0b" alt="Concept Atlas status"></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🧪 Get marked on an algorithm</h3>
+      <p>The Lab plays an algorithm back step by step, then asks <i>you</i> for the next step and names the misconception when you get it wrong. The engine is hand-written and deterministic, never a model.</p>
+      <a href="https://lab.vandansheth.in"><img src="https://img.shields.io/website?url=https%3A%2F%2Flab.vandansheth.in&label=the%20lab&up_message=live&down_message=down&up_color=3dff9a&style=flat-square&labelColor=080d0b" alt="The Lab status"></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🧾 Prove work nobody can see</h3>
+      <p><a href="https://github.com/vandan08/ledgerline">Ledgerline</a> issues Ed25519-signed receipts of merged-PR activity in private repos. Anyone can verify one offline, without seeing the code.</p>
+      <a href="https://ledgerline.vandansheth.in"><img src="https://img.shields.io/website?url=https%3A%2F%2Fledgerline.vandansheth.in&label=ledgerline&up_message=live&down_message=down&up_color=3dff9a&style=flat-square&labelColor=080d0b" alt="Ledgerline status"></a>
+    </td>
+  </tr>
+</table>
+
 Also: **[cortex](https://github.com/vandan08/cortex)**, a Claude Code plugin that mines my own sessions for reusable skills. Capture is automatic, but promoting a skill is deliberately a human step.
 
 <details>
 <summary><b>At work: what I build at OneIT</b></summary>
 <br>
 
+- Fixed client penetration-test findings, including injection and input-validation flaws.
+- Role-based access control across the client, trainer and admin portals of a learning platform.
+- Field-level encryption and masking for personal data.
 - An AI wrapper that puts several LLM providers (OpenAI, Anthropic) behind one API, plus Model Context Protocol workflows for context, tool use and grounding.
 - A CorePlan API integration, delivered solo: scheduled batch sync of about 10,000 records a day through a multithreaded worker pool, surfaced in Angular dashboards.
 - An offline-first Angular PWA for field crews, with IndexedDB and a custom sync engine for low-connectivity sites.
@@ -115,6 +139,9 @@ Also: **[cortex](https://github.com/vandan08/cortex)**, a Claude Code plugin tha
 
 | | |
 |---|---|
+| **Security** | Threat modelling (STRIDE) · OWASP Top 10 · Burp Suite · Semgrep · Trivy · OPA / Rego · Vault |
+| **Risk** | CVSS · EPSS · CISA KEV · SBOM (CycloneDX) · OpenVEX |
+| **Learning now** | ISO 27001 · NIST CSF 2.0 · TryHackMe Cyber Security 101 |
 | **Languages** | Java · Go · TypeScript · Python · SQL · Solidity |
 | **Backend** | Spring Boot · Spring Security · REST · PostgreSQL · Redis |
 | **Infrastructure** | Docker · Kubernetes / Helm · GitHub Actions · Prometheus · OpenTelemetry |
@@ -126,5 +153,5 @@ Also: **[cortex](https://github.com/vandan08/cortex)**, a Claude Code plugin tha
 
 <p align="center">
   BCA, Indus University (First Class with Distinction) · Coding World Cup 2023 finalist, AIR 88<br>
-  <sub>The animations on this page are hand-written SVG in <a href="assets">assets/</a>. No tracking, no third-party widgets.</sub>
+  <sub>The animations on this page are hand-written SVG in <a href="assets">assets/</a>. The scan is a joke, the projects are real.</sub>
 </p>
